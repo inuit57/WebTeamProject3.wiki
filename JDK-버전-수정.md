@@ -5,6 +5,7 @@
 
 1) JDK 8u281 다운로드 
 - [링크](https://drive.google.com/file/d/1MuuBiSgcul4gjfvEk-hNhLcLVY2KWOHz/view?usp=sharing)
+- [링크2 : 오라클 사이트](https://www.oracle.com/java/technologies/javase/javase8u211-later-archive-downloads.html)
 
 2) JDK 설치 
 - 압축 해제하고 실행하시면 됩니다. 
