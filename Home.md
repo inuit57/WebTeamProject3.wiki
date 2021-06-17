@@ -1,4 +1,4 @@
-Welcome to the WebTeamProject3 wiki!
+자랑스러운 우리 팀원들과 함께 머리 맞대가면서 해결해나간 팀프로젝트의 흔적.
 
 ## 협업 관련 자료 모음
 1) [DB구조](https://github.com/inuit57/WebTeamProject3/wiki/DB-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC) 
