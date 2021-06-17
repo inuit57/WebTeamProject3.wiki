@@ -5,7 +5,8 @@
 ## 구글 
 - 구글 차트 API 
      - [참고자료](https://m.blog.naver.com/qbxlvnf11/221471476543)
-- 
+- 구글 Recapcha API 자료 
+     - [참고자료](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=silentis&logNo=220754289458)
 
 ## 네이버
 - 네이버 스마트 에디터 (게시판) 
