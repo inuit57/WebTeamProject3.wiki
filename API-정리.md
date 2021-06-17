@@ -8,8 +8,9 @@
 - 
 
 ## 네이버
-
-
+- 네이버 스마트 에디터 (게시판) 
+    - [참고자료](https://marsland.tistory.com/500) 
+    - [공식문서](https://developers.naver.com/docs/smarteditor/tutorial/)
 ## 카카오 
 
 ## 그 외
