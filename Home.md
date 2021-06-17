@@ -19,3 +19,4 @@ Welcome to the WebTeamProject3 wiki!
 1) [JDK  버전 수정](https://github.com/inuit57/WebTeamProject3/wiki/JDK-%EB%B2%84%EC%A0%84-%EC%88%98%EC%A0%95)
 2) [프로젝트 설정 수정-실행했는데 서버에 안 올라가면 볼 것](https://github.com/inuit57/WebTeamProject3/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%A4%ED%96%89-%EC%95%88-%EB%90%A0-%EB%95%8C-%EB%B3%BC-%EA%B2%83-(Dynamic-Web-Project%EB%A1%9C-%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0))
 3) [GIT 관련 오류 모음](https://github.com/inuit57/WebTeamProject3/wiki/GIT-%EA%B4%80%EB%A0%A8-%EC%98%A4%EB%A5%98-%EC%A0%95%EB%A6%AC)
+4) [부트스트랩 적용이 안되요ㅠㅠ](https://github.com/inuit57/WebTeamProject3/wiki/%EB%B6%80%ED%8A%B8%EC%8A%A4%ED%8A%B8%EB%9E%A9-%EC%A0%81%EC%9A%A9-%EC%95%88%EB%90%98%EB%8A%94-%EC%98%A4%EB%A5%98)
