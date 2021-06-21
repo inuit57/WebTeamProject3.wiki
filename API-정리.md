@@ -9,7 +9,7 @@
      - [참고자료](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=silentis&logNo=220754289458)
 
 ## 네이버
-- 네이버 스마트 에디터 (게시판) -> 아영씨한테 문의하기! 
+- [네이버 스마트 에디터 (게시판)](https://github.com/inuit57/WebTeamProject3/wiki/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EC%97%90%EB%94%94%ED%84%B0-API)
     - [참고자료](https://marsland.tistory.com/500) 
     - [공식문서](https://developers.naver.com/docs/smarteditor/tutorial/)
     - [참고자료2](https://junesker.tistory.com/16)
