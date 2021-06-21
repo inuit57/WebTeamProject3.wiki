@@ -1,4 +1,4 @@
-[스마트에디터2 적용 참고](https://blog.naver.com/javaking75/220249200436)
+[스마트에디터2 적용 참고](https://junesker.tistory.com/16)
 
 
 [이미지 업로드 JSP 참고](https://blog.naver.com/javaking75/220249200436)
