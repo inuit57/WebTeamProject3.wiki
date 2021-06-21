@@ -9,10 +9,12 @@
      - [참고자료](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=silentis&logNo=220754289458)
 
 ## 네이버
-- 네이버 스마트 에디터 (게시판) 
+- 네이버 스마트 에디터 (게시판) -> 아영씨한테 문의하기! 
     - [참고자료](https://marsland.tistory.com/500) 
     - [공식문서](https://developers.naver.com/docs/smarteditor/tutorial/)
     - [참고자료2](https://junesker.tistory.com/16)
+    - 참고 : DB에 저장될 때 html태그 형식으로 저장되어서 이미지 이름을 따로 DB에 저장할 필요는 없다. 
+
 
 ## 카카오 
 
