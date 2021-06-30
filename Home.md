@@ -13,6 +13,7 @@
 2) [CSS 정리](https://github.com/inuit57/WebTeamProject3/wiki/CSS) 
 3) [기타 자료](https://github.com/inuit57/WebTeamProject3/wiki/%EC%9E%90%EB%A3%8C-%EC%B0%B8%EA%B3%A0-%EB%B0%8F-%EC%A0%95%EB%A6%AC) 
 4) [소켓 통신 정리](https://github.com/inuit57/WebTeamProject3/wiki/%EC%86%8C%EC%BC%93-%ED%86%B5%EC%8B%A0-%EC%9E%90%EB%A3%8C-%EB%AA%A8%EC%9D%8C(STOMP))
+5) [JS 정리](https://github.com/inuit57/WebTeamProject3/wiki/JS-%EA%B4%80%EB%A0%A8-%EC%A0%95%EB%A6%AC)
 
 ## 프로젝트 진행 중 발생한 각종 오류 해결 모음 
 - 제목을 누르면 해당 페이지로 이동합니다. 
