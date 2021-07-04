@@ -23,3 +23,7 @@
 - [adminlte.io/](http://www.adminlte.io)
 - [bootswatch.com/](http://www.bootswatch.com)
 - [startbootstrap.com/](http://www.startbootstrap.com)
+
+
+### 기타 자료
+- [모달](https://gahyun-web-diary.tistory.com/186)
